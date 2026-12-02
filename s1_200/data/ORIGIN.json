@@ -1,0 +1,122 @@
+{
+  "source_record": "code&data.zip",
+  "source_url": "https://figshare.com/s/c962d29d7752e27176be",
+  "source_file_id": 59909351,
+  "source_archive_sha256": "5dc76dd3ce9c6518ad50959377c55d907ea363923f6dbb75ecd21fc236685ad1",
+  "source_member": "code&data/data/offline/S1.mat",
+  "source_mat_sha256": "c57b2c90eb6fefcaa9b57c899a9ef4e9d47ab2577c8cf2712ab31001f26d86da",
+  "paper_title": "A High-Speed Visual BCI Based on Hybrid Frequency–Phase–Space Encoding and High-Density EEG Decoding",
+  "paper_authors": [
+    "Gege Ming",
+    "Weihua Pei",
+    "Sen Tian",
+    "Xiaogang Chen",
+    "Xiaorong Gao",
+    "Yijun Wang"
+  ],
+  "paper_doi": "https://doi.org/10.34133/cbsystems.0555",
+  "dataset_license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "attribution": "EEG recordings from the published dataset accompanying Ming et al. (2026). Obtain the original offline S1.mat from the source record. This repository includes source metadata, not the original recordings or MATLAB files.",
+  "source_dataset_key": "data250Hz",
+  "source_hdf5_axes": [
+    "physical_block",
+    "target",
+    "time_sample",
+    "released_channel"
+  ],
+  "source_hdf5_shape": [
+    18,
+    200,
+    185,
+    66
+  ],
+  "source_matlab_axes": [
+    "released_channel",
+    "time_sample",
+    "target",
+    "physical_block"
+  ],
+  "source_matlab_shape": [
+    66,
+    185,
+    200,
+    18
+  ],
+  "subset_filename": "raw.npy (locally generated in data_cache/)",
+  "subset_sha256": "d6c7a3d897d4c8961036d0ae3d7ee9a959da60f2ffdf62e7df887b709dd18fca",
+  "subset_file_bytes": 23976128,
+  "subset_axes": [
+    "target",
+    "physical_block",
+    "selected_channel",
+    "time_sample"
+  ],
+  "subset_shape": [
+    200,
+    18,
+    9,
+    185
+  ],
+  "dtype": "little-endian float32",
+  "fs_hz": 250,
+  "selected_matlab_channels_one_based": [
+    22,
+    28,
+    29,
+    30,
+    32,
+    33,
+    34,
+    60,
+    64
+  ],
+  "transform": "Selected 9 of 66 released channels in the author Channel9 order. Reordered axes and saved as a C-contiguous NumPy array. Kept all 200 classes, 18 physical blocks and 185 samples per trial. The sample values are identical to the selected data250Hz recordings prior to the benchmark filter bank.",
+  "verification": {
+    "all_selected_scalar_values_compared_to_source": 5994000,
+    "checks_all_nine_channels": true,
+    "matches_archived_unfiltered_input_sha256": true,
+    "direct_hdf5_examples_one_based": [
+      {
+        "target": 1,
+        "physical_block": 1,
+        "selected_channel": 1,
+        "source_channel": 22,
+        "time_sample": 1,
+        "value": 2043.84326171875
+      },
+      {
+        "target": 2,
+        "physical_block": 6,
+        "selected_channel": 5,
+        "source_channel": 32,
+        "time_sample": 62,
+        "value": 7793.93310546875
+      },
+      {
+        "target": 113,
+        "physical_block": 11,
+        "selected_channel": 8,
+        "source_channel": 60,
+        "time_sample": 85,
+        "value": 4383.74267578125
+      },
+      {
+        "target": 199,
+        "physical_block": 17,
+        "selected_channel": 7,
+        "source_channel": 34,
+        "time_sample": 160,
+        "value": 6770.04443359375
+      },
+      {
+        "target": 200,
+        "physical_block": 18,
+        "selected_channel": 9,
+        "source_channel": 64,
+        "time_sample": 185,
+        "value": 6004.9296875
+      }
+    ]
+  }
+}

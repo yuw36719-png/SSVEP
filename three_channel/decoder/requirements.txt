@@ -1,0 +1,6 @@
+# Windows x86-64, CPython 3.14.6. CPU inference; tested torch build: 2.11.0+cu128.
+numpy==2.5.2
+scipy==1.18.1
+scikit-learn==1.9.1
+torch==2.11.0
+threadpoolctl==3.7.0

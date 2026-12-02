@@ -1,1 +1,42 @@
-# SSVEP
+# SSVEP 离线解码论文主结果
+
+本仓库提供两个独立实验的源码、参考成绩和核验入口。三通道实验使用 Wang Benchmark 与 BETA 的 40 类任务。200 目标实验使用 Ming 等人数据的 S1、九通道。两个实验各自安装依赖。
+
+| 实验 | 主要结果 | 复现范围 |
+|---|---|---|
+| 三通道、0.5 秒、每类一次目标校准 | Wang 确认集 28 人，无 G 版 69.40%，OS-SSVEP 63.18%；BETA 70 人，60.85% 与 52.85% | 从 EEG 和冻结的来源权重生成两套逐试次预测，再按被试配对生成论文表。[两行主表](results/three_channel_main.csv) |
+| 200 目标、S1 九通道、每类两次校准 | 同位置迁移方法在 0.5 / 0.2 秒为 75.22% / 52.78%，同预算 FB-TDCA 为 64.25% / 46.50% | 从作者的官方 S1.mat 重新拟合，生成六种主条件及八种三因素组合在两档窗长下的结果。[28 行参考表](s1_200/expected/全部条件成绩.csv) |
+
+## 三通道实验
+
+输入包括 Wang 和 BETA 的官方 MAT、这项研究的冻结权重附件，以及两份固定版本的作者依赖。两个上游获取工具会逐文件验证 SHA-256。请下载下方的权重 ZIP，解压到仓库外的目录（示例中为 `../weights`）；其下应直接包含 `nog_weights/` 和 `os_weights/`。无 G 解码使用 40 份来源编码器权重，OS 使用 9 份 L23 确认折权重。附件 SHA-256 为 `036114f2d2669176606d6d8ac489f2d301cdaa157e8f6a66f0daf67b364c3bce`。[下载三通道冻结权重 ZIP](https://github.com/yuw36719-png/SSVEP/releases/download/paper-results-v1.0.0/ssvep-three-channel-weights.zip) · [无 G 输入与权重说明](three_channel/decoder/README.md) · [OS 作者代码与确认流程](three_channel/os_eeg/README.md)
+
+以下命令从仓库根目录运行。请在三通道专用 Python 3.13 环境中执行。第一步安装软件依赖；CUDA 用户按本机设备安装匹配的 PyTorch 构建。复算全体需要 Wang 35 人、BETA 70 人，OS 的经典分支也会读取各折来源被试的 EEG。如果已经有官方数据，可以跳过两个 EEG 下载命令。[Wang 和 BETA 下载页](https://bci.med.tsinghua.edu.cn/download.html)
+
+~~~sh
+python -m pip install -r three_channel/requirements.txt
+python three_channel/decoder/prepare_assets.py mssame --download --out ../upstream/mssame
+python three_channel/os_eeg/prepare_author.py --download --out ../upstream/os_ssvep
+python three_channel/decoder/fetch_data.py wang --people all --data ../eeg
+python three_channel/decoder/fetch_data.py beta --people all --data ../eeg
+python -B three_channel/reproduce_main.py --data ../eeg --weights ../weights --mssame ../upstream/mssame --os-author ../upstream/os_ssvep --workers 4 --out ../three_channel_run
+~~~
+
+使用 NVIDIA CUDA 处理 OS 神经分支时，可在最后一行加 `--os-device cuda`。结果位于 `../three_channel_run/main_results.json`。若某阶段中断，可用对应子目录的命令单独重做该阶段，之后运行 `three_channel/comparison/replay_os.py` 汇总两套已算预测。Wang 的七名选导开发被试不进入配对确认表。Wang 其余 28 人曾作为来源被试参与选导模型拟合；确认阶段各折的目标被试从该折的来源训练中留出。两队列的配对差分别为 **+6.21 [5.02, 7.49]** 和 **+8.00 [7.16, 8.84]** 个百分点，方括号为按被试重采样的逐项 95% 区间。无 G 是历史结果字段 `B_noG`；早期含 G 的 B 有不同的成绩。每个队列中的比较均为回顾性离线评估。[选导、逐键核对与配对统计](three_channel/comparison/README.md)
+
+## S1 的 200 目标实验
+
+按作者论文给出的 Figshare 分享项取得 `code&data.zip`，从中取 `code&data/data/offline/S1.mat`。该实验使用独立 Python 3.13 环境和自己的数值库版本。进入 `s1_200` 后运行以下两条命令，替换最后一项文件路径。[论文作者数据](https://figshare.com/s/c962d29d7752e27176be) · [实验协议和运行指南](s1_200/README.md)
+
+~~~sh
+python -m pip install -r requirements.txt
+python -B reproduce.py --source-mat "path/to/S1.mat"
+~~~
+
+中文论文表生成在 `runs/s1_v1/paper/全部条件成绩.csv`，验收报告为 `reproduction_check.json`。两档时间窗及所有方法共用 S1 的 3,600 个物理试次，实验沿用整试次双向滤波。ITR 是离线公式换算结果。
+
+## 独立核验与材料来源
+
+三通道实验的完整复算使用逐人的实际 EEG 窗，并在读取时核对窗内样本、刺激频率和相位的指纹。另用两位 S01 的完整官方 MAT 检查了无 G 原始数据入口，并用 BETA S01 原始 MAT 检查了 OS 目标端。200 目标实验直接使用官方离线 S1.mat。[本次本地验收](results/verification.json)
+
+三通道的 49 个冻结权重随版本发布，解码器逐文件校验指纹。研究源码的许可见仓库根目录。数据获取及使用以各作者发布项为准，第三方实现的固定版本和出处见各实验说明。[冻结权重下载](https://github.com/yuw36719-png/SSVEP/releases/download/paper-results-v1.0.0/ssvep-three-channel-weights.zip) · [仓库许可证](LICENSE)

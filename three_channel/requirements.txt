@@ -1,0 +1,8 @@
+# Joint EEG-to-table environment validated on Windows x86-64, CPython 3.13.15.
+# The GPU run used PyTorch 2.11.0+cu130. The device option defaults to CPU.
+numpy==2.5.2
+scipy==1.18.1
+scikit-learn==1.7.1
+torch==2.11.0
+threadpoolctl==3.6.0
+joblib==1.6.0

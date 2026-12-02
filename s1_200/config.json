@@ -1,0 +1,45 @@
+{
+  "subject": "S1",
+  "official_mat_archive_member": "code&data/data/offline/S1.mat",
+  "optional_local_npy": "data/S1_official9.npy",
+  "data_sha256": "c57b2c90eb6fefcaa9b57c899a9ef4e9d47ab2577c8cf2712ab31001f26d86da",
+  "seed": 20261201,
+  "channels_one_based": [
+    22,
+    28,
+    29,
+    30,
+    32,
+    33,
+    34,
+    60,
+    64
+  ],
+  "fs": 250,
+  "latency_points": 35,
+  "targets": 200,
+  "windows_samples": [
+    125,
+    50
+  ],
+  "blocks": 18,
+  "physical_block_folds": "hold out block k for each k=0..17. Anchor: remaining 17. Limited: (k+1)%18 and (k+2)%18; other 15 unused in that fold.",
+  "class_order": "five consecutive positions [right,down,left,up,center] for each row-major screen flicker",
+  "cue_seconds": 0.5,
+  "anchor_method": "fb_tdca",
+  "limited_methods": [
+    "fb_tdca",
+    "own",
+    "original",
+    "adapted",
+    "adapted_own_final"
+  ],
+  "protocol": "Single subject exploratory; same official nine, same five zero-phase full-epoch filters; primary 125 samples, secondary 50. No test-derived weights. No hardware timing/online claims.",
+  "dependencies": {
+    "numpy": "2.2.6",
+    "scipy": "1.15.3",
+    "h5py": "3.13.0",
+    "threadpoolctl": "3.6.0"
+  },
+  "input_npy_sha256": "d6c7a3d897d4c8961036d0ae3d7ee9a959da60f2ffdf62e7df887b709dd18fca"
+}

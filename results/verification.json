@@ -1,0 +1,238 @@
+{
+  "three_channel": {
+    "input_scope": "105 participants' recorded EEG windows, stimulus tables and SHA-256 checked before decoding; Wang and BETA S01 official MAT also tested directly.",
+    "no_G_checked": {
+      "model_variant": "B_noG",
+      "subjects": 105,
+      "decisions": 75600,
+      "rotations": 490,
+      "mismatched_blocks": [],
+      "all_predictions_match_reference": true
+    },
+    "OS_confirmation": {
+      "montage": [
+        "POZ",
+        "PO6",
+        "OZ"
+      ],
+      "participants": 98,
+      "cohorts": {
+        "wang": {
+          "hits": 21230,
+          "decisions": 33600
+        },
+        "beta": {
+          "hits": 17759,
+          "decisions": 33600
+        }
+      },
+      "all_keys_match_archive": true,
+      "mismatched_subjects": []
+    },
+    "OS_BETA_S01_official_target_CPU": {
+      "montage": [
+        "POZ",
+        "PO6",
+        "OZ"
+      ],
+      "participants": 1,
+      "cohorts": {
+        "beta": {
+          "hits": 342,
+          "decisions": 480
+        }
+      },
+      "all_keys_match_archive": true,
+      "mismatched_subjects": []
+    },
+    "comparison_with_archived_scores_and_layout_selection": {
+      "layout": 23,
+      "channels": [
+        "POZ",
+        "PO6",
+        "OZ"
+      ],
+      "development_layouts_checked": 84,
+      "development_people": 7,
+      "winning_development_hits": 4890,
+      "development_decisions_per_layout": 8400,
+      "B_noG_source": "decoder_output",
+      "OS_source": "decoder_output",
+      "confidence_interval": "pointwise 95% percentile bootstrap over paired subjects",
+      "bootstrap_seed": 20261201,
+      "bootstrap_resamples": 100000,
+      "cohorts": [
+        {
+          "dataset": "wang",
+          "participants": 28,
+          "decisions": 33600,
+          "B_noG_hits": 23317,
+          "OS_selected_hits": 21230,
+          "B_noG_pct": 69.39583333333333,
+          "B_noG_ci95_pct": [
+            61.6875,
+            76.70535714285714
+          ],
+          "OS_selected_pct": 63.18452380952381,
+          "OS_selected_ci95_pct": [
+            55.27678571428571,
+            70.81845238095238
+          ],
+          "paired_gain_pp": 6.211309523809525,
+          "paired_ci95_pp": [
+            5.023809523809524,
+            7.488095238095238
+          ],
+          "relative_gain_pct": 9.830428638718791,
+          "relative_ci95_pct": [
+            7.537374845053416,
+            12.749871064237603
+          ],
+          "wins": 28,
+          "ties": 0,
+          "losses": 0,
+          "replay_OS_keys_different_from_archived": 0,
+          "fresh_B_noG_keys_different_from_archived": 0,
+          "fresh_OS_keys_different_from_archived": 0
+        },
+        {
+          "dataset": "beta",
+          "participants": 70,
+          "decisions": 33600,
+          "B_noG_hits": 20446,
+          "OS_selected_hits": 17759,
+          "B_noG_pct": 60.851190476190474,
+          "B_noG_ci95_pct": [
+            55.74999999999999,
+            65.73221726190475
+          ],
+          "OS_selected_pct": 52.854166666666664,
+          "OS_selected_ci95_pct": [
+            48.044642857142854,
+            57.50297619047619
+          ],
+          "paired_gain_pp": 7.99702380952381,
+          "paired_ci95_pp": [
+            7.157738095238095,
+            8.836309523809524
+          ],
+          "relative_gain_pct": 15.130356438988679,
+          "relative_ci95_pct": [
+            13.384723692329752,
+            17.04670380739787
+          ],
+          "wins": 70,
+          "ties": 0,
+          "losses": 0,
+          "replay_OS_keys_different_from_archived": 0,
+          "fresh_B_noG_keys_different_from_archived": 0,
+          "fresh_OS_keys_different_from_archived": 0
+        }
+      ]
+    },
+    "fresh_joint_entry": "three_channel/reproduce_main.py",
+    "frozen_weights_companion_sha256": "036114f2d2669176606d6d8ac489f2d301cdaa157e8f6a66f0daf67b364c3bce",
+    "environment": {
+      "python": "3.13.15",
+      "numpy": "2.5.2",
+      "scipy": "1.18.1",
+      "scikit-learn": "1.7.1",
+      "torch": "2.11.0+cu130",
+      "device_os_full": "cuda",
+      "device_no_G": "cpu"
+    },
+    "method_scope": "Target-side fitting and inference with frozen source models. The 84-layout ranking was replayed from saved development predictions. The Wang confirmation cohort contributed source data in the earlier layout-selection model."
+  },
+  "s1_200": {
+    "official_mat_full_run": {
+      "input": {
+        "type": "official_mat",
+        "sha256": "c57b2c90eb6fefcaa9b57c899a9ef4e9d47ab2577c8cf2712ab31001f26d86da"
+      },
+      "reference_results_zip": "SSVEP200_S1_全部成绩.zip",
+      "executed_in_fresh_directory": true,
+      "frozen_environment": {
+        "numpy": "2.2.6",
+        "scipy": "1.15.3",
+        "h5py": "3.13.0",
+        "threadpoolctl": "3.6.0"
+      },
+      "package_python": "3.13.15 (tags/v3.13.15:4061bc4, Aug  5 2026, 13:05:39) [MSC v.1944 64 bit (AMD64)]",
+      "jobs": 4,
+      "runtime_seconds": 256.5,
+      "release_inventory_files_verified": 25,
+      "score_archives_compared": 108,
+      "score_archives_identical": 108,
+      "score_archive_mismatches": [],
+      "additional_archived_tables_compared": {
+        "main_confusion": 36,
+        "factorial_confusion": 48,
+        "prediction_csv": 2,
+        "paired_and_classes_csv": 2,
+        "factorial_statistic_csv": 6
+      },
+      "archived_table_mismatches": [],
+      "reproduction_check": {
+        "scope": "all",
+        "blocks": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18
+        ],
+        "score_matrices_checked": 504,
+        "trial_method_cases_checked": 100800,
+        "summary_rows_checked": 46,
+        "paper_rows_checked": 28,
+        "differences": [],
+        "passed": true
+      },
+      "passed": true
+    },
+    "final_report_path_validation": {
+      "clean_missing_input_displays_correct_guidance": true,
+      "final_release_against_full_fit": {
+        "summary_rows_checked": 46,
+        "paper_rows_checked": 28,
+        "score_matrices_checked": 504,
+        "trial_method_cases_checked": 100800,
+        "differences": []
+      },
+      "archive_fields_unchanged_except_source_paths": 672,
+      "all_28_row_sources_resolve_for_both_tables": {
+        "runs/s1_v1/evaluation/metrics.csv": 1,
+        "runs/s1_v1/evaluation/folds.csv": 1,
+        "factorial/folds/*.npz": 36,
+        "factorial/evaluation/cells.csv": 1
+      },
+      "final_release_manifest_sha256": "bda42fef868e720e3fc963c1fea17f08cb9b069aac2e90357698ec233a594ba0",
+      "final_official_mat_smoke": {
+        "scope": "main",
+        "blocks": [
+          1
+        ],
+        "score_matrices_checked": 12,
+        "trial_method_cases_checked": 2400,
+        "summary_rows_checked": 0,
+        "paper_rows_checked": 0,
+        "differences": [],
+        "passed": true
+      },
+      "passed": true
+    }
+  }
+}
