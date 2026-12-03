@@ -1,0 +1,3 @@
+﻿subject,window_s,n,per_target_calibration,b_correct,fb_correct,b_acc_pct,fb_acc_pct,diff_pp,b_only,fb_only,net_correct,blocks_won,blocks_tied,blocks_lost
+S1,0.5,3600,17,2928,3187,81.33333333333333,88.52777777777777,-7.194444444444445,171,430,-259,0,0,18
+S1,0.2,3600,17,2220,2667,61.666666666666664,74.08333333333333,-12.416666666666666,284,731,-447,0,0,18
