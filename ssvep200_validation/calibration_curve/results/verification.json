@@ -1,0 +1,8 @@
+{
+  "folds": 8640,
+  "subject_points": 480,
+  "unique_physical_trials": 54000,
+  "paired_trial_budget_window_rows": 1728000,
+  "endpoint_folds_matched": 576,
+  "endpoint_paired_predictions_matched": 115200
+}

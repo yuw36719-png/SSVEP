@@ -1,0 +1,152 @@
+{
+  "subjects": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+  ],
+  "development_subject": 1,
+  "confirmation_subjects": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+  ],
+  "calibration_repeats": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17
+  ],
+  "windows_samples": [
+    125,
+    50
+  ],
+  "methods": [
+    "adapted",
+    "fb_tdca"
+  ],
+  "split": "hold out physical block k; next n cyclic training blocks; n=17 sorted",
+  "input_fingerprints": {
+    "S1": {
+      "raw_sha256": "d6c7a3d897d4c8961036d0ae3d7ee9a959da60f2ffdf62e7df887b709dd18fca",
+      "mat_sha256": "c57b2c90eb6fefcaa9b57c899a9ef4e9d47ab2577c8cf2712ab31001f26d86da"
+    },
+    "S2": {
+      "raw_sha256": "fbed7e2b46afcaa919bc7bb7e9db6156e633d5d6a84efccd12c4e55d88898558",
+      "mat_sha256": "cff8b755fd610727fb756c81eef048dae11c9eadacb97021cb0c09aff2677e0d"
+    },
+    "S3": {
+      "raw_sha256": "48bf29d98173234f9b76d43dcb009c4c02a829ec225ce319b9ec1733961537d2",
+      "mat_sha256": "e239aee560799abc67152c8f8f538f597e5f9e6647bda5ee022730bf19fd06fb"
+    },
+    "S4": {
+      "raw_sha256": "ede1e5d835725331f48e79ce87cbaa15d631b4ac91f67d82c1ae6363d107dcba",
+      "mat_sha256": "982d08633128ae1f2ac318b5a9c1b80787f8618832835c42fd3f8a1538c3234e"
+    },
+    "S5": {
+      "raw_sha256": "e53270d73d0efc4f6ab17ce4e3271dc9e141c4cc052d2bbdcd67cb5456cdf27c",
+      "mat_sha256": "90e0dc53c5bf26fc2568774363326a2c479a065134e6db0aa80df4d522147fc1"
+    },
+    "S6": {
+      "raw_sha256": "8c01a5e257a6bac76fdaf4d228d919f7458bb5bf0ed29be8286c9ea94ed755f2",
+      "mat_sha256": "5212f54639274a8287405f1ae66580f00278c98b39252b64702e14286a7f2af3"
+    },
+    "S7": {
+      "raw_sha256": "f17e95f84050bd34e7048c2a012e21389f2d4076f8c7ed0b574e9612700e61ff",
+      "mat_sha256": "84a2fc80941a239b8980c023c3624c6a13c5db96bc5eb290717efe4f5a12131b"
+    },
+    "S8": {
+      "raw_sha256": "264515734160a0565e1536c69810ffa1b896547b28f8efcb08193191220797e1",
+      "mat_sha256": "4b71679be39b5f6b0caceae94cf0a6e03de5b41693a12735b3d2424240715eea"
+    },
+    "S9": {
+      "raw_sha256": "b6e85f4cf3bf615b56d51404a25bbb8b01a7ce4f8473eccbd61d330d4da3bf32",
+      "mat_sha256": "be981fbad45b1cda07b8cd449670b153b2c337a65a360cdd8dc0721f074c94e6"
+    },
+    "S10": {
+      "raw_sha256": "f8ddda0eedfacb884f1461c1f3dfc3065a1525a4a17a72398c91b0fcf89ca2a2",
+      "mat_sha256": "a490e0a7176237d576dc560bdcc24faccf98124196e89427c67540df62334aae"
+    },
+    "S11": {
+      "raw_sha256": "faffa66e143787a1836a243247266bacb144e57a5017532a905fac223f7d9880",
+      "mat_sha256": "e87a842b62ec3acf9b440086fee783e1a826e14481e62e1dced3204a8f6db424"
+    },
+    "S12": {
+      "raw_sha256": "151e66f2bf8479aee113ae09df01527f446f84b36c3d8afafbdcf1ac033ca34a",
+      "mat_sha256": "cf7143852f55f5db40fdf7e6e0a99dc48e041cb9c9380b91537dd4c0c982fc2f"
+    },
+    "S13": {
+      "raw_sha256": "7475620a3714dc9ddc343f2c5a4d7d5b975e38a4006b96b06cf9150db1be6b76",
+      "mat_sha256": "333e6b2bd916621104b6b3aaa811cb38b367d7adf13e28897d34c2fdf52417cc"
+    },
+    "S14": {
+      "raw_sha256": "6b09d0c9871c4061eb71980d2a36dbf4d94cbcacc74cd6e750f71bd9a0a72e0e",
+      "mat_sha256": "ef7a9cdbfcf3f305d2dd61b2ea00fff4b34d97d3c325d3c18413e1d38b5df5df"
+    },
+    "S15": {
+      "raw_sha256": "a0cf65f176faf6dc6aa7e41895caddb8a1a01d21059919e03b4eab6fd965a9ed",
+      "mat_sha256": "097db5fd0ae5cc48f8d47576b4a896623ab92f7abeca58408e90db549e6c1a69"
+    }
+  },
+  "frozen_code_sha256": {
+    "config.json": "940f6fe3be9d30d3dc23ef8312a1f919f3225752c8745c93e3104ede26101463",
+    "baseline.py": "b7fc569f4ad9ca51ba27f4530440762a83c88357880864f9908669d6e3d07f3c",
+    "experiment.py": "5dc9df924520776b8981d560e9fd29b7491898200d2587d80485f63b04fe663c",
+    "migration.py": "eebc5ef285808df31ab43540d6a4adb57250522f7bc94409ff5468c35da93834",
+    "source/covariance_readout.py": "28c8e82c6da8a17e279d3f22d6d3710f6548fe89e1ecc7c5afd387e8782d3b26",
+    "source/subspace.py": "7e071d5287774764c5a6fe160c7ee2339877eceecf339e8855fbea0cfdde8b54",
+    "source/delay.py": "f4eb0e4a822c092bd59f33e167f6248427642d22dec3ec7b70678924001d2495",
+    "source/deploy.py": "7abedcac0403b3c67ee8f84e31cbda47d7882a4d6823713d5f2a3813b8cfeb2a",
+    "source/decoder.py": "dfc369c6ae4fc1d03642786c762936eeba52d15c8dae5bfbc55da098216fec22"
+  },
+  "versions": {
+    "numpy": "2.2.6",
+    "scipy": "1.15.3",
+    "h5py": "3.13.0",
+    "threadpoolctl": "3.6.0"
+  },
+  "dgx_python": "3.12.3",
+  "dgx_machine": "aarch64",
+  "windows_python": "3.13.15",
+  "completed_windows_folds": 786,
+  "completed_dgx_s1_folds": 576,
+  "remaining_dgx_folds": 7278,
+  "calibration_runner_sha256": "b6d69942c4f0e83903f8571261fcae1c5122fefd9500d89c7a2c61aa761ede83",
+  "dgx_runner_sha256": "a0a1b25c1b8f273bfdba54392ba443bd2af27cb2f516fc690a09f243553760be",
+  "host_guard": "14 validation subjects, both windows, test block 1, two calibration blocks",
+  "uncertainty": "paired t intervals in 14 subjects, plus simultaneous Bonferroni over all 32 window-budget comparisons"
+}
