@@ -1,0 +1,37 @@
+{
+  "rows": [
+    22,
+    28,
+    29,
+    30,
+    32,
+    33,
+    34,
+    60,
+    64
+  ],
+  "per_person_calibration_trials": 400,
+  "checks": [
+    {
+      "subject": 1,
+      "test_block_one_based": 1,
+      "matched_200way": 200,
+      "singletons": 3,
+      "max_absolute_score_difference": 1.6599129093464171e-06
+    },
+    {
+      "subject": 6,
+      "test_block_one_based": 8,
+      "matched_200way": 200,
+      "singletons": 3,
+      "max_absolute_score_difference": 1.8380330994993699e-06
+    },
+    {
+      "subject": 15,
+      "test_block_one_based": 17,
+      "matched_200way": 200,
+      "singletons": 3,
+      "max_absolute_score_difference": 1.4282461195946894e-06
+    }
+  ]
+}

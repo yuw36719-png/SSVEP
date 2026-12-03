@@ -1,0 +1,7 @@
+{
+  "official_mat_digests": 15,
+  "cache_arrays_verified": 90,
+  "original_score_archives_verified": 270,
+  "original_joint_and_known_region_choices_per_method": 54000,
+  "inputs_manifest_sha256": "c13d2923fc990d03c6b6899df235ad1a035a680079a71d72eda15af527743723"
+}

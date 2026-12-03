@@ -1,0 +1,25 @@
+{
+  "experts": [
+    "spatial",
+    "topography"
+  ],
+  "fraction": 0.65,
+  "channels_one_based": [
+    22,
+    28,
+    29,
+    30,
+    32,
+    33,
+    34,
+    60,
+    64
+  ],
+  "window_samples": 125,
+  "personal_blocks": 2,
+  "development_subject": 1,
+  "development_trials": 3600,
+  "correct": 3008,
+  "best_s1_correct": 3017,
+  "simpler_within_trials": 9
+}

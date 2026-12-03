@@ -1,0 +1,58 @@
+{
+  "historical_sha256": {
+    "predictions.csv": "b4bb7fe1c440857fea3fe44d23542699e54ced8c9163adc9a10442db4c62949c",
+    "predictions.npz": "2a821cd8d5afa2bea0061440fa93db6edd8f21572cb75698ded4f90716a93942"
+  },
+  "archives": {
+    "S01.npz": "c2cb1a3194712503ee361b49f258eef20fd94f5b05e85ba10b15008f8e68d782",
+    "S02.npz": "c44cddfcdaa0311000aa04778f61bc8f398e3cea2aeb1deb816a158d5f93748a",
+    "S03.npz": "1f3d0b4d03f64adde28240cf89cb426424a951c8c6a6a1c5cb6e8aa2591c0a69",
+    "S04.npz": "3ef398863db60afdddfe244a9e5ad25e04881b20ceaa0932b3c8e8163768fd1f",
+    "S05.npz": "dce96be759b4e2784ef878e76f55a358948598a59858f0c80decc70a5d401ebe",
+    "S06.npz": "f86a9e199af43ae6cb9c27a7045084c952feee758bf99317a89d4ec7f9e14969",
+    "S07.npz": "11b08573eb8ef4ef1a42a3d9193e53ba3e0d07572da62fc53034dce58f113f0a",
+    "S08.npz": "9098ad18e3a9d80298db8f30eab6c14b1d1ff7d6a8c82d4cdbba1fea6dff8ccf",
+    "S09.npz": "6ec9763c16a331e698361c8105c33666eace7229a7e127e34de82fe73a69461f",
+    "S10.npz": "947aed8113a1f3c6628e03d677c11a5c022e49246e89ba3851976e89638d00d0",
+    "S11.npz": "cd8181bce9b63dcc556a777807a2a2e23648b83446221011e44710005868391f",
+    "S12.npz": "1484bf40d7d9c32762526ba3a225f58acf00b869bb35aa2aedddc4f981c577f7",
+    "S13.npz": "32ab40237bfaa5856d5f2e89bd3f049afbbfbe6bda8abf77af3d7dc27817423c",
+    "S14.npz": "0ef7cb981b62b78698dbb5b3b7a87089b83e8e6f38bb715fc7d0c29a25fc60b3",
+    "S15.npz": "3be9de9d1f580d17167b3406a993cd5b628b42ace7e3f392afe1ccf6a3295f22"
+  },
+  "physical_blocks_per_person": 18,
+  "personal_calibration_trials_per_fold": 400,
+  "development_subject": 1,
+  "development_trials": 3600,
+  "evaluation_subjects": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+  ],
+  "evaluation_trials": 50400,
+  "matched_historical_decisions_each_method": 54000,
+  "matched_historical_csv_decisions_each_method": 50400,
+  "unchanged_original_flicker_decisions": 54000,
+  "channels_one_based": [
+    22,
+    28,
+    29,
+    30,
+    32,
+    33,
+    34,
+    60,
+    64
+  ]
+}
