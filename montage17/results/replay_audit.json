@@ -1,0 +1,158 @@
+{
+  "scope": "Independent official-MAT replay spot checks carried out in the source experiments before packaging. Query labels are restored only for scoring. Subject and block identify the matched physical trials.",
+  "indexing": "Blocks and single-trial target IDs are zero-based. Subject indices follow the public dataset.",
+  "settings": {
+    "left9_05": {
+      "folds": [
+        {
+          "subject": "S6",
+          "test_block": 17,
+          "n_queries": 200,
+          "inner_fits": 17,
+          "matched_decisions": {
+            "full": {
+              "joint_200": 200,
+              "known_region_five": 200
+            },
+            "uncorrected": {
+              "joint_200": 200,
+              "known_region_five": 200
+            }
+          },
+          "max_abs_difference": {
+            "inner": 0.0,
+            "coef": 0.0,
+            "uncorrected": 0.0,
+            "full": 0.0
+          },
+          "single_trial_target_ids": [
+            184,
+            96,
+            118
+          ],
+          "single_trial_vs_batch_max_abs_difference": 5.7220458984375e-06
+        },
+        {
+          "subject": "S15",
+          "test_block": 0,
+          "n_queries": 200,
+          "inner_fits": 17,
+          "matched_decisions": {
+            "full": {
+              "joint_200": 200,
+              "known_region_five": 200
+            },
+            "uncorrected": {
+              "joint_200": 200,
+              "known_region_five": 200
+            }
+          },
+          "max_abs_difference": {
+            "inner": 0.0,
+            "coef": 0.0,
+            "uncorrected": 0.0,
+            "full": 0.0
+          },
+          "single_trial_target_ids": [
+            27,
+            5,
+            193
+          ],
+          "single_trial_vs_batch_max_abs_difference": 7.62939453125e-06
+        }
+      ]
+    },
+    "left9_02": {
+      "folds": [
+        {
+          "subject": "S6",
+          "test_block": 17,
+          "n_queries": 200,
+          "inner_fits": 17,
+          "matched_decisions": {
+            "full": {
+              "joint_200": 200,
+              "known_region_five": 200
+            },
+            "uncorrected": {
+              "joint_200": 200,
+              "known_region_five": 200
+            }
+          },
+          "max_abs_difference": {
+            "inner": 0.0,
+            "coef": 0.0,
+            "uncorrected": 0.0,
+            "full": 0.0
+          },
+          "single_trial_target_ids": [
+            18,
+            50,
+            156
+          ],
+          "single_trial_vs_batch_max_abs_difference": 3.337860107421875e-06
+        }
+      ]
+    },
+    "mixed21_05": {
+      "folds": [
+        {
+          "subject": "S6",
+          "test_block": 17,
+          "n_queries": 200,
+          "inner_fits": 17,
+          "matched_decisions": {
+            "full": {
+              "joint_200": 200,
+              "known_region_five": 200
+            },
+            "uncorrected": {
+              "joint_200": 200,
+              "known_region_five": 200
+            }
+          },
+          "max_abs_difference": {
+            "inner": 0.0,
+            "coef": 0.0,
+            "uncorrected": 0.0,
+            "full": 0.0
+          },
+          "single_trial_target_ids": [
+            18,
+            50,
+            156
+          ],
+          "single_trial_vs_batch_max_abs_difference": 9.5367431640625e-06
+        },
+        {
+          "subject": "S15",
+          "test_block": 0,
+          "n_queries": 200,
+          "inner_fits": 17,
+          "matched_decisions": {
+            "full": {
+              "joint_200": 200,
+              "known_region_five": 200
+            },
+            "uncorrected": {
+              "joint_200": 200,
+              "known_region_five": 200
+            }
+          },
+          "max_abs_difference": {
+            "inner": 0.0,
+            "coef": 0.0,
+            "uncorrected": 0.0,
+            "full": 0.0
+          },
+          "single_trial_target_ids": [
+            68,
+            114,
+            0
+          ],
+          "single_trial_vs_batch_max_abs_difference": 8.58306884765625e-06
+        }
+      ]
+    }
+  }
+}

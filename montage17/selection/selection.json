@@ -1,0 +1,185 @@
+{
+  "winner": "r13",
+  "rows": [
+    4,
+    6,
+    12,
+    14,
+    16,
+    17,
+    20,
+    21,
+    23,
+    28,
+    30,
+    32,
+    33,
+    34,
+    39,
+    44,
+    47,
+    50,
+    51,
+    57,
+    58
+  ],
+  "anchors": [
+    32,
+    33,
+    34
+  ],
+  "counts": {
+    "left": 13,
+    "midline": 1,
+    "right": 7
+  },
+  "electrodes": [
+    {
+      "mat_row": 4,
+      "figure_inferred_label": "OCB2",
+      "figure_inferred_side": "right"
+    },
+    {
+      "mat_row": 6,
+      "figure_inferred_label": "P5h",
+      "figure_inferred_side": "left"
+    },
+    {
+      "mat_row": 12,
+      "figure_inferred_label": "POO1",
+      "figure_inferred_side": "left"
+    },
+    {
+      "mat_row": 14,
+      "figure_inferred_label": "O1h",
+      "figure_inferred_side": "left"
+    },
+    {
+      "mat_row": 16,
+      "figure_inferred_label": "POO6h",
+      "figure_inferred_side": "right"
+    },
+    {
+      "mat_row": 17,
+      "figure_inferred_label": "PPO7h",
+      "figure_inferred_side": "left"
+    },
+    {
+      "mat_row": 20,
+      "figure_inferred_label": "P3",
+      "figure_inferred_side": "left"
+    },
+    {
+      "mat_row": 21,
+      "figure_inferred_label": "P1",
+      "figure_inferred_side": "left"
+    },
+    {
+      "mat_row": 23,
+      "figure_inferred_label": "P2",
+      "figure_inferred_side": "right"
+    },
+    {
+      "mat_row": 28,
+      "figure_inferred_label": "PO3",
+      "figure_inferred_side": "left"
+    },
+    {
+      "mat_row": 30,
+      "figure_inferred_label": "PO4",
+      "figure_inferred_side": "right"
+    },
+    {
+      "mat_row": 32,
+      "figure_inferred_label": "O1",
+      "figure_inferred_side": "left"
+    },
+    {
+      "mat_row": 33,
+      "figure_inferred_label": "Oz",
+      "figure_inferred_side": "midline"
+    },
+    {
+      "mat_row": 34,
+      "figure_inferred_label": "O2",
+      "figure_inferred_side": "right"
+    },
+    {
+      "mat_row": 39,
+      "figure_inferred_label": "OCB1",
+      "figure_inferred_side": "left"
+    },
+    {
+      "mat_row": 44,
+      "figure_inferred_label": "POO9h",
+      "figure_inferred_side": "left"
+    },
+    {
+      "mat_row": 47,
+      "figure_inferred_label": "POO2",
+      "figure_inferred_side": "right"
+    },
+    {
+      "mat_row": 50,
+      "figure_inferred_label": "POO5h",
+      "figure_inferred_side": "left"
+    },
+    {
+      "mat_row": 51,
+      "figure_inferred_label": "PPO5h",
+      "figure_inferred_side": "left"
+    },
+    {
+      "mat_row": 57,
+      "figure_inferred_label": "PPO1h",
+      "figure_inferred_side": "left"
+    },
+    {
+      "mat_row": 58,
+      "figure_inferred_label": "PPO2h",
+      "figure_inferred_side": "right"
+    }
+  ],
+  "final_criterion": [
+    "correct",
+    "known_region_five",
+    "proxy_total",
+    "prefer_r13"
+  ],
+  "native_development": {
+    "r13": {
+      "correct": 5113,
+      "known_region_five": 5133,
+      "proxy_total": 5997,
+      "trials": 6000
+    },
+    "r14": {
+      "correct": 5111,
+      "known_region_five": 5131,
+      "proxy_total": 5982,
+      "trials": 6000
+    }
+  },
+  "subjects": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "test_blocks_zero_based": [
+    0,
+    3,
+    6,
+    9,
+    12,
+    15
+  ],
+  "trials_per_candidate": 6000,
+  "calibration_trials": 3400,
+  "prefix_samples": 160,
+  "decision_samples": 125,
+  "selection_without_evaluation_subjects": true,
+  "candidate_proxy_record_sha256": "e199dd3145443cd6c11ab1e049cd16786f0a1aecbcf3eacfd3019929ed4d15d0",
+  "native_decision_sha256": "1b38ce7b13e2994f62f9baa34f3ceb52c815574f6cfc4655a8fab58e05314178"
+}

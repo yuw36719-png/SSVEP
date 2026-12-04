@@ -1,0 +1,96 @@
+{
+  "participants": [
+    {
+      "subject": 1,
+      "author_archive_sha256": "26649769323b131d7af23e6ed0cd1ee0c8c7c8bf825ecd06301c9dbfd3ed528a",
+      "top1_matches": 3600,
+      "within_region_five_matches": 3600
+    },
+    {
+      "subject": 2,
+      "author_archive_sha256": "01bcc8cb77b58d114c1a5235b69605da08ff7e39f54120c5d857d38d27bb6d0c",
+      "top1_matches": 3600,
+      "within_region_five_matches": 3600
+    },
+    {
+      "subject": 3,
+      "author_archive_sha256": "c1acadeda41c996bed66bdb44cf4649f8d80c18e323f8646bf3c16d116cf5e0a",
+      "top1_matches": 3600,
+      "within_region_five_matches": 3600
+    },
+    {
+      "subject": 4,
+      "author_archive_sha256": "cb41e33f8bb011814515a741d9531e1e9275e466f3af0617fe2d10c4a8d9b347",
+      "top1_matches": 3600,
+      "within_region_five_matches": 3600
+    },
+    {
+      "subject": 5,
+      "author_archive_sha256": "bd029c73f33056f5db1e21642e55a3195c32581e08ef72d2152c360912b77ec1",
+      "top1_matches": 3600,
+      "within_region_five_matches": 3600
+    },
+    {
+      "subject": 6,
+      "author_archive_sha256": "050571d30dc908666625ccd5493997d62bd05ef262e779c01b9056d1f5a21d97",
+      "top1_matches": 3600,
+      "within_region_five_matches": 3600
+    },
+    {
+      "subject": 7,
+      "author_archive_sha256": "ac30d1ba144f503fec1486739666c42ab9e16c0aaf9c06444bdd8bd5e673af63",
+      "top1_matches": 3600,
+      "within_region_five_matches": 3600
+    },
+    {
+      "subject": 8,
+      "author_archive_sha256": "f7a6206e953d7c7e72b2633dde865f48dcd378ab777193c6534ed24936da76a2",
+      "top1_matches": 3600,
+      "within_region_five_matches": 3600
+    },
+    {
+      "subject": 9,
+      "author_archive_sha256": "50976791bf1f9b3064704c60b2decb97d3cc5111773ff2d7e7f4c06c8ee0569d",
+      "top1_matches": 3600,
+      "within_region_five_matches": 3600
+    },
+    {
+      "subject": 10,
+      "author_archive_sha256": "82290501355d7f5986e854e336142e026c529a65ca03d889b96ce1183ceba081",
+      "top1_matches": 3600,
+      "within_region_five_matches": 3600
+    },
+    {
+      "subject": 11,
+      "author_archive_sha256": "2dfcdd018f0d1ebce8a51f546ab5e025f73a07c845aaf285dbf4905351c3bd55",
+      "top1_matches": 3600,
+      "within_region_five_matches": 3600
+    },
+    {
+      "subject": 12,
+      "author_archive_sha256": "252115886085cc2cccb0c0a97871142fe32c300e400aa0d5661537e37fcdca7a",
+      "top1_matches": 3600,
+      "within_region_five_matches": 3600
+    },
+    {
+      "subject": 13,
+      "author_archive_sha256": "4a233cfc91e729567c610ff04105a09f6f2b9210ec0b14a2e9385c0d13143937",
+      "top1_matches": 3600,
+      "within_region_five_matches": 3600
+    },
+    {
+      "subject": 14,
+      "author_archive_sha256": "3b46b8bf1707a3bca8c0549a69bc3afed603bdf168661b20907f8b16874cff1d",
+      "top1_matches": 3600,
+      "within_region_five_matches": 3600
+    },
+    {
+      "subject": 15,
+      "author_archive_sha256": "fb99d92711599f59ea898d34fb6d15fd64b0cceaaa77f56d25602dae90e10d30",
+      "top1_matches": 3600,
+      "within_region_five_matches": 3600
+    }
+  ],
+  "top1_matches": 54000,
+  "within_region_five_matches": 54000
+}

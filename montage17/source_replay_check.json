@@ -1,0 +1,264 @@
+{
+  "protocol": "Independent source replay from official MAT EEG",
+  "subject": 6,
+  "test_block_one_based": 18,
+  "training_blocks_one_based": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17
+  ],
+  "calibration_trials": 3400,
+  "donor_subjects": [
+    2,
+    3,
+    4,
+    5
+  ],
+  "inner_validation_blocks": 17,
+  "training_blocks_per_inner_model": 16,
+  "official_input_manifest": "ssvep200_validation/inputs.sha256",
+  "official_inputs_sha256": {
+    "S2.mat": "cff8b755fd610727fb756c81eef048dae11c9eadacb97021cb0c09aff2677e0d",
+    "S3.mat": "e239aee560799abc67152c8f8f538f597e5f9e6647bda5ee022730bf19fd06fb",
+    "S4.mat": "982d08633128ae1f2ac318b5a9c1b80787f8618832835c42fd3f8a1538c3234e",
+    "S5.mat": "90e0dc53c5bf26fc2568774363326a2c479a065134e6db0aa80df4d522147fc1",
+    "S6.mat": "5212f54639274a8287405f1ae66580f00278c98b39252b64702e14286a7f2af3"
+  },
+  "formula": "A known-region five-way decision is the position with the largest score within the true region, evaluated after inference.",
+  "array_hash_encoding": "SHA-256 of NumPy array data bytes in C order on a little-endian system",
+  "software": {
+    "python": "3.13.15",
+    "numpy": "2.2.6",
+    "scipy": "1.15.3",
+    "h5py": "3.13.0"
+  },
+  "replay_source_sha256": {
+    "montage17/replay.py": "20ba0ed20d426ef982011bc7a90aeda0632cfa45a163f3f523a7e48f1bb0a8e6",
+    "montage17/model/__init__.py": "47f2de7d4211d6e5b96fc272dd43f15172516405483d248d07ce3c9364d36b3b",
+    "montage17/model/components.py": "d2287691ce4f4f18559e4473cec69212006f1121f335808808c0fa04515b7af1",
+    "montage17/model/donor_time.py": "11dbded9e852728b001823759242eb7a61afc59bd340448ce98dc243904cf871",
+    "montage17/model/harmonic_position.py": "19056eea1c7cdfff1d0fa6b8b405c03bd019e0e5551a71e217a41b008e9ae7de",
+    "montage17/model/personal.py": "a6e504e490f0eb63244d358fc0a6a6360501ccce44493ccc2ca98dc2d9258a7d",
+    "montage17/model/position_aux.py": "364aabeb0aa95ceb0cb097b0fce7828aba3c2ba7d99567cb0675e94f9ba58944",
+    "montage17/model/readout.py": "7d4188dad0b3866143247aacbb1484c6141854626ae495144ddc940f9b5e45d2",
+    "montage17/model/spatial.py": "c8d4c056b057e0653dbd2da937d6b564bbad9536bcf7e6fda8f1f3a650e9ed2f",
+    "montage17/model/spatial_templates.py": "bb92919de6db23b058a57d91b721d9684028e1e57bceb905270c6ca177e0eb0d",
+    "montage17/model/templates.py": "cf54cfff57e9b46b975f45b2233017dea5ecc5521486712747e7eabeff455337",
+    "montage17/model/transfer.py": "28b7c874655a510fafadc75d416a47310406d918b9b5ed08a6b6e304eeb5cc78",
+    "montage17/model/window.py": "3a3e2b5bb40b385a5395465935f5748272f6dda111b3e19e90434ce00c79d4f7"
+  },
+  "configurations": {
+    "left9_05": {
+      "command": [
+        "python",
+        "-m",
+        "montage17.replay",
+        "--condition",
+        "left9_05",
+        "--official",
+        "<official-offline-mat-dir>",
+        "--output",
+        "<replay-output-dir>",
+        "--subjects",
+        "6",
+        "--blocks",
+        "18",
+        "--check"
+      ],
+      "rows_one_based": [
+        7,
+        12,
+        14,
+        19,
+        28,
+        32,
+        33,
+        34,
+        57
+      ],
+      "prefix_samples": 160,
+      "decision_samples": 125,
+      "release_prediction_archive": "montage17/results/left9_05/S06.npz",
+      "release_prediction_archive_sha256": "3a22336e6b31dd7521505b89eaa1ff13c18f0d1ceca345472f6d4debb518d8c0",
+      "prediction_agreements_out_of_200": {
+        "full": 200,
+        "uncorrected": 200,
+        "full_five": 200,
+        "uncorrected_five": 200
+      },
+      "correct_out_of_200": {
+        "full": 143,
+        "uncorrected": 143,
+        "full_five": 146,
+        "uncorrected_five": 146
+      },
+      "historical_independent_fold_npz_sha256": "ec82479e29c045155a232c98e06d1ef52f631f467001e21c75862685488d77f3",
+      "max_absolute_difference_from_historical_independent_fold": {
+        "full": 0.0,
+        "uncorrected": 0.0,
+        "inner": 0.0,
+        "coef": 0.0
+      },
+      "reconstructed_array_sha256": {
+        "full": "716acc3a8b745471dee5d489bc0e223bfd043949dbc929e2117b09e94a3cd68d",
+        "uncorrected": "dd092c9519d3fd75647285d2ba80ffb2a481350c3182875fad05faad5d7c97c9",
+        "inner": "e26c98e73c69b2696e71d3c80d6b1fc99d40f5cfcc23df740acea977614f108f",
+        "coef": "e44c34c9bab13adb61b6f93fe5d54b6ecc457b0c24ebc07ecbbacc73e6eb018b"
+      },
+      "model_weights_sha256": {
+        "inner": "e7096a02d1de3e3cfac48048d0fc478acab0c16477b0496fb31e1cc97c1df002",
+        "outer": "a397bf930760cc88b4a0f2d5a066fc38eaf5233ce0410b747d16a7d2239d519b"
+      }
+    },
+    "left9_02": {
+      "command": [
+        "python",
+        "-m",
+        "montage17.replay",
+        "--condition",
+        "left9_02",
+        "--official",
+        "<official-offline-mat-dir>",
+        "--output",
+        "<replay-output-dir>",
+        "--subjects",
+        "6",
+        "--blocks",
+        "18",
+        "--check"
+      ],
+      "rows_one_based": [
+        7,
+        12,
+        14,
+        19,
+        28,
+        32,
+        33,
+        34,
+        57
+      ],
+      "prefix_samples": 85,
+      "decision_samples": 50,
+      "release_prediction_archive": "montage17/results/left9_02/S06.npz",
+      "release_prediction_archive_sha256": "ab63f473ab31f8e42b59bb788e6b49a96dab405d60f15443c11d97b22d6d4e1a",
+      "prediction_agreements_out_of_200": {
+        "full": 200,
+        "uncorrected": 200,
+        "full_five": 200,
+        "uncorrected_five": 200
+      },
+      "correct_out_of_200": {
+        "full": 88,
+        "uncorrected": 92,
+        "full_five": 113,
+        "uncorrected_five": 116
+      },
+      "historical_independent_fold_npz_sha256": "fc020ec33ef8dd44498c9bfb0ae5d44ddae45a2418f34b52b707a084832e636a",
+      "max_absolute_difference_from_historical_independent_fold": {
+        "full": 0.0,
+        "uncorrected": 0.0,
+        "inner": 0.0,
+        "coef": 0.0
+      },
+      "reconstructed_array_sha256": {
+        "full": "c0cc21856978c9f52e80f2d85253eb693e663938f177ccb64eb50ab5bca744b8",
+        "uncorrected": "bc2b15f99fc6c1972a0b43300f18b51616ecd8f7e367fa161a2d482a096f7d1b",
+        "inner": "ae83edce1d656bc9788ed3088298daf59411f81b7247462cc5eab2beae536a7c",
+        "coef": "600957a5a05a7c0447a30fb7e517f77bd97aead0d2b683db2541977e97bbca03"
+      },
+      "model_weights_sha256": {
+        "inner": "176f0a32fafe169858c96808641dfd4e0fab91f236f7af32de72d06e7997ff9f",
+        "outer": "607f84c66bacad4b0f84d3222a7a46e7b23f0dc9ba9b618707a3ec697adb53e1"
+      }
+    },
+    "mixed21_05": {
+      "command": [
+        "python",
+        "-m",
+        "montage17.replay",
+        "--condition",
+        "mixed21_05",
+        "--official",
+        "<official-offline-mat-dir>",
+        "--output",
+        "<replay-output-dir>",
+        "--subjects",
+        "6",
+        "--blocks",
+        "18",
+        "--check"
+      ],
+      "rows_one_based": [
+        4,
+        6,
+        12,
+        14,
+        16,
+        17,
+        20,
+        21,
+        23,
+        28,
+        30,
+        32,
+        33,
+        34,
+        39,
+        44,
+        47,
+        50,
+        51,
+        57,
+        58
+      ],
+      "prefix_samples": 160,
+      "decision_samples": 125,
+      "release_prediction_archive": "montage17/results/mixed21_05/S06.npz",
+      "release_prediction_archive_sha256": "5f0126fa7ec33c03368034a41ebfc0e1ab4b6562caa5e7ecb8d8a58f42a3e508",
+      "prediction_agreements_out_of_200": {
+        "full": 200,
+        "uncorrected": 200,
+        "full_five": 200,
+        "uncorrected_five": 200
+      },
+      "correct_out_of_200": {
+        "full": 161,
+        "uncorrected": 158,
+        "full_five": 163,
+        "uncorrected_five": 160
+      },
+      "historical_independent_fold_npz_sha256": "9b8ab8308151e726024091c9f9c6b37d7c652bd03cff7ff37631bfbd817b909d",
+      "max_absolute_difference_from_historical_independent_fold": {
+        "full": 0.0,
+        "uncorrected": 0.0,
+        "inner": 0.0,
+        "coef": 0.0
+      },
+      "reconstructed_array_sha256": {
+        "full": "d812bab702a33a35cb2e2a3b02588705fd540129336be293d7f795609a2441ef",
+        "uncorrected": "1c6d4513763e6a74a64fe90d1a615f56d4fbfe01e739e2465d03384d46c65b4d",
+        "inner": "e4f2edf9ca12c7994fef80274bf217f00947e31a03a190a7829f224a83ee9447",
+        "coef": "eb6e85aec903f6ad2b985943bb37ef79371d081eb7c8ddad4266b0b697377d9d"
+      },
+      "model_weights_sha256": {
+        "inner": "9605f14e6c84517902d0b8ef44ade141c719aa412b55e6cd58956c6729e30d29",
+        "outer": "1986218db3fef566eb7ae4e7ece715beb1c402b4d5ee90fcb071b75beb9784b0"
+      }
+    }
+  }
+}

@@ -1,0 +1,160 @@
+{
+  "winner": "r13",
+  "candidates": {
+    "r13": {
+      "rows": [
+        4,
+        6,
+        12,
+        14,
+        16,
+        17,
+        20,
+        21,
+        23,
+        28,
+        30,
+        32,
+        33,
+        34,
+        39,
+        44,
+        47,
+        50,
+        51,
+        57,
+        58
+      ],
+      "correct": 5113,
+      "known_region_five": 5133,
+      "trials": 6000,
+      "proxy_total": 5997
+    },
+    "r14": {
+      "rows": [
+        4,
+        12,
+        14,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        23,
+        28,
+        32,
+        33,
+        34,
+        45,
+        47,
+        49,
+        50,
+        51,
+        57,
+        58
+      ],
+      "correct": 5111,
+      "known_region_five": 5131,
+      "trials": 6000,
+      "proxy_total": 5982
+    }
+  },
+  "per_subject": [
+    {
+      "candidate": "r13",
+      "subject": 1,
+      "correct": 1124,
+      "known_region_five": 1124,
+      "trials": 1200
+    },
+    {
+      "candidate": "r13",
+      "subject": 2,
+      "correct": 1079,
+      "known_region_five": 1083,
+      "trials": 1200
+    },
+    {
+      "candidate": "r13",
+      "subject": 3,
+      "correct": 964,
+      "known_region_five": 965,
+      "trials": 1200
+    },
+    {
+      "candidate": "r13",
+      "subject": 4,
+      "correct": 932,
+      "known_region_five": 936,
+      "trials": 1200
+    },
+    {
+      "candidate": "r13",
+      "subject": 5,
+      "correct": 1014,
+      "known_region_five": 1025,
+      "trials": 1200
+    },
+    {
+      "candidate": "r14",
+      "subject": 1,
+      "correct": 1124,
+      "known_region_five": 1126,
+      "trials": 1200
+    },
+    {
+      "candidate": "r14",
+      "subject": 2,
+      "correct": 1063,
+      "known_region_five": 1066,
+      "trials": 1200
+    },
+    {
+      "candidate": "r14",
+      "subject": 3,
+      "correct": 963,
+      "known_region_five": 965,
+      "trials": 1200
+    },
+    {
+      "candidate": "r14",
+      "subject": 4,
+      "correct": 959,
+      "known_region_five": 961,
+      "trials": 1200
+    },
+    {
+      "candidate": "r14",
+      "subject": 5,
+      "correct": 1002,
+      "known_region_five": 1013,
+      "trials": 1200
+    }
+  ],
+  "physical_test_blocks": [
+    0,
+    3,
+    6,
+    9,
+    12,
+    15
+  ],
+  "participants": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "calibration_blocks": 17,
+  "calibration_trials": 3400,
+  "decision_samples": 125,
+  "criterion": [
+    "correct",
+    "known_region_five",
+    "proxy_total",
+    "prefer_r13"
+  ],
+  "fit": "Fit readouts and fusion on the other four people, excluding the held person from all training donors"
+}

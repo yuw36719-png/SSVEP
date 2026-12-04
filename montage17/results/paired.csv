@@ -1,0 +1,16 @@
+config,method,reference_config,reference_method,metric,subjects,matched_trials,config_only,reference_only,delta_pp,lower95_pp,upper95_pp,higher,tied,lower
+mixed21_05,full,left9_05,full,joint_200,10,36000,3451,1108,6.508333,3.793304,9.223362,10,0,0
+mixed21_05,full,left9_05,full,region,10,36000,533,101,1.200000,-0.092476,2.492476,9,1,0
+mixed21_05,full,left9_05,full,known_region_five,10,36000,3172,1101,5.752778,3.628045,7.877511,10,0,0
+left9_05,full,left9_02,full,joint_200,10,36000,10910,1731,25.497222,20.852307,30.142137,10,0,0
+left9_05,full,left9_02,full,region,10,36000,6304,306,16.661111,9.583258,23.738965,10,0,0
+left9_05,full,left9_02,full,known_region_five,10,36000,8239,2102,17.047222,14.925866,19.168579,10,0,0
+left9_05,full,left9_05,uncorrected,joint_200,10,36000,441,335,0.294444,0.159933,0.428956,10,0,0
+left9_05,full,left9_05,uncorrected,region,10,36000,12,12,0.000000,-0.020946,0.020946,2,6,2
+left9_05,full,left9_05,uncorrected,known_region_five,10,36000,452,344,0.300000,0.138079,0.461921,10,0,0
+left9_02,full,left9_02,uncorrected,joint_200,10,36000,379,311,0.188889,0.012943,0.364834,7,0,3
+left9_02,full,left9_02,uncorrected,region,10,36000,73,81,-0.022222,-0.068871,0.024427,3,2,5
+left9_02,full,left9_02,uncorrected,known_region_five,10,36000,465,357,0.300000,0.089955,0.510045,7,1,2
+mixed21_05,full,mixed21_05,uncorrected,joint_200,10,36000,334,213,0.336111,0.132504,0.539718,9,0,1
+mixed21_05,full,mixed21_05,uncorrected,region,10,36000,2,2,0.000000,-0.013247,0.013247,2,6,2
+mixed21_05,full,mixed21_05,uncorrected,known_region_five,10,36000,344,216,0.355556,0.131758,0.579353,9,0,1
