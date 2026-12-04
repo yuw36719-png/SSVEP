@@ -1,0 +1,229 @@
+{
+  "subjects": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "test_blocks_zero_based": [
+    0,
+    3,
+    6,
+    9,
+    12,
+    15
+  ],
+  "anchors": [
+    32,
+    33,
+    34
+  ],
+  "allowed_pairs": [
+    [
+      5,
+      48,
+      "PPO9h",
+      "PPO10h"
+    ],
+    [
+      6,
+      15,
+      "P5h",
+      "P6h"
+    ],
+    [
+      7,
+      1,
+      "OCB1h",
+      "OCB2h"
+    ],
+    [
+      12,
+      47,
+      "POO1",
+      "POO2"
+    ],
+    [
+      13,
+      10,
+      "P9h",
+      "P10h"
+    ],
+    [
+      14,
+      2,
+      "O1h",
+      "O2h"
+    ],
+    [
+      17,
+      41,
+      "PPO7h",
+      "PPO8h"
+    ],
+    [
+      18,
+      26,
+      "P7",
+      "P8"
+    ],
+    [
+      19,
+      25,
+      "P5",
+      "P6"
+    ],
+    [
+      20,
+      24,
+      "P3",
+      "P4"
+    ],
+    [
+      21,
+      23,
+      "P1",
+      "P2"
+    ],
+    [
+      27,
+      31,
+      "PO7",
+      "PO8"
+    ],
+    [
+      28,
+      30,
+      "PO3",
+      "PO4"
+    ],
+    [
+      35,
+      36,
+      "CB1",
+      "CB2"
+    ],
+    [
+      39,
+      4,
+      "OCB1",
+      "OCB2"
+    ],
+    [
+      40,
+      11,
+      "PO9h",
+      "PO10h"
+    ],
+    [
+      43,
+      9,
+      "P7h",
+      "P8h"
+    ],
+    [
+      44,
+      52,
+      "POO9h",
+      "POO10h"
+    ],
+    [
+      45,
+      38,
+      "P1h",
+      "P2h"
+    ],
+    [
+      49,
+      42,
+      "POO7",
+      "POO8"
+    ],
+    [
+      50,
+      16,
+      "POO5h",
+      "POO6h"
+    ],
+    [
+      51,
+      3,
+      "PPO5h",
+      "PPO6h"
+    ],
+    [
+      53,
+      46,
+      "P3h",
+      "P4h"
+    ],
+    [
+      54,
+      55,
+      "P9",
+      "P10"
+    ],
+    [
+      57,
+      58,
+      "PPO1h",
+      "PPO2h"
+    ]
+  ],
+  "objective": "Maximize total five-choice correct across both budgets, five subjects and six dev folds; ties smaller added row. Choose better side after 6 additions; ties left.",
+  "calibration": "Next cyclic block, one trial per labelled target. Region supplied for the development screening proxy only.",
+  "sides": [
+    {
+      "side": "left",
+      "rows": [
+        7,
+        12,
+        14,
+        19,
+        28,
+        32,
+        33,
+        34,
+        57
+      ],
+      "full_correct": 3275,
+      "sparse_correct": 2378,
+      "denominator_each": 6000
+    },
+    {
+      "side": "right",
+      "rows": [
+        2,
+        4,
+        16,
+        32,
+        33,
+        34,
+        46,
+        47,
+        58
+      ],
+      "full_correct": 3187,
+      "sparse_correct": 2347,
+      "denominator_each": 6000
+    }
+  ],
+  "selected": {
+    "side": "left",
+    "rows": [
+      7,
+      12,
+      14,
+      19,
+      28,
+      32,
+      33,
+      34,
+      57
+    ],
+    "full_correct": 3275,
+    "sparse_correct": 2378,
+    "denominator_each": 6000
+  }
+}
