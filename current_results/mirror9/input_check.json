@@ -1,0 +1,264 @@
+{
+  "physical_montage": "right homologues of selected six left electrodes with fixed occipital core",
+  "channel_rows_one_based": [
+    1,
+    2,
+    25,
+    30,
+    32,
+    33,
+    34,
+    47,
+    58
+  ],
+  "row_pairs_left_to_right": [
+    [
+      7,
+      1
+    ],
+    [
+      12,
+      47
+    ],
+    [
+      14,
+      2
+    ],
+    [
+      19,
+      25
+    ],
+    [
+      28,
+      30
+    ],
+    [
+      57,
+      58
+    ]
+  ],
+  "fixed_rows": [
+    32,
+    33,
+    34
+  ],
+  "prefix_samples": 160,
+  "response_samples": 125,
+  "held_last_sample_points": 25,
+  "all_raw_trials_checked": 54000,
+  "nan_tail_single_filter_checks": 270,
+  "cache_arrays_verified": 90,
+  "source_script_sha256": "9e8402a55bfad10633619f2c14752e57ff7d40abca8ec2f1bd3061c1fca2f5fd",
+  "subjects": [
+    {
+      "subject": 1,
+      "official_sha256": "c57b2c90eb6fefcaa9b57c899a9ef4e9d47ab2577c8cf2712ab31001f26d86da",
+      "array_sha256": {
+        "raw": "a0090870eb2183ad99da6fa57cb81db67abeae8770b66f42e05b7276e12decf1",
+        "band1": "82c6d39e21c1ac643c3ec19c17fdf840cd0e5c451a49e8c8374fea4051179e1e",
+        "band2": "f8b7d510dc75db003ee7226b32f546ccc149281161274f0266028fd3b59ab20b",
+        "band3": "9e780ca723f12b86bef82342ae1448753b6154bb9ef9941ce946b586f2f8ab37",
+        "band4": "c600d2bc32bbda5741136bb8ec773ca256b7b722c368466951b0ff57f5f4d1f6",
+        "band5": "82f63a4244154c210354c0bee700df8a61ceb6e59bb2b668d680be1ada7d75ab"
+      },
+      "exact_official_raw_trials": 3600,
+      "nan_tail_single_filter_checks": 18
+    },
+    {
+      "subject": 2,
+      "official_sha256": "cff8b755fd610727fb756c81eef048dae11c9eadacb97021cb0c09aff2677e0d",
+      "array_sha256": {
+        "raw": "8786cccd2a894bc7c51cf7a96df57550b70d9e96e534b79498eeaf4449821853",
+        "band1": "54cf45aec9eecbce084683d95ffd1504c2297f8f5041aea5f42bb3046a1795e5",
+        "band2": "c0427a166a13fe43cf5837b9e32044a37715d052c672c50375eb1893440feb3b",
+        "band3": "7a544618fc2bb9adecf9eb62547c024db63eb4662e2ef5d7833febef3fd29969",
+        "band4": "2714496ce8d44bbe05370a76485e75313e42466faf155b5e6f7c1849289d2fa2",
+        "band5": "5fefebed92950aeaae2b0e401cd79e6f93cfe8fbe5e0caac409fb9b9afcdcc28"
+      },
+      "exact_official_raw_trials": 3600,
+      "nan_tail_single_filter_checks": 18
+    },
+    {
+      "subject": 3,
+      "official_sha256": "e239aee560799abc67152c8f8f538f597e5f9e6647bda5ee022730bf19fd06fb",
+      "array_sha256": {
+        "raw": "7f042ffe122755bcff0b455f492e6cd241a3153477cb226882cba65e58c990e0",
+        "band1": "a8d549f0b86a20e9a8a3df4e89a4c347492085afa1f56bb428f334fc681d88bd",
+        "band2": "d7469819ef38515f9a9e729af215ba4c341e75557cf9cb2066634c0b91310afd",
+        "band3": "a0493a5c8043555d48f571069f29fd3fd728389dfa192d066979cd9fd1a878dc",
+        "band4": "fd0eafb60dbbb62447fab242a380b46f13da87873e967823176928bde2c87332",
+        "band5": "ff077969aa9e969e95e1f9442d12e71ebd4223f426d0dc3f8530b7c856d96373"
+      },
+      "exact_official_raw_trials": 3600,
+      "nan_tail_single_filter_checks": 18
+    },
+    {
+      "subject": 4,
+      "official_sha256": "982d08633128ae1f2ac318b5a9c1b80787f8618832835c42fd3f8a1538c3234e",
+      "array_sha256": {
+        "raw": "a845b983d690421233add3526574a88df0437d6b396a5ad5be4678130262e6bd",
+        "band1": "a1f16cce17d4734f3a65b335639a178bd49fbf4b2cf653eb711e3bb1cbdefed2",
+        "band2": "bf98cc79fd1d343b44df4ad6e587455079ecea445a8a83d1c8f1cccce21ebd0a",
+        "band3": "c11d0f5837658133fe8428d5d53e2251f69a2c465ab991143e20890233268896",
+        "band4": "e06fed3a1a588d739e9ca06433fcbb5bcf4f25c8ddaf7d96a0dd246af031b4c1",
+        "band5": "ad7ed9fc41887b0f3587b09afc19df9c91d397950f738fd53bd543e930dbb860"
+      },
+      "exact_official_raw_trials": 3600,
+      "nan_tail_single_filter_checks": 18
+    },
+    {
+      "subject": 5,
+      "official_sha256": "90e0dc53c5bf26fc2568774363326a2c479a065134e6db0aa80df4d522147fc1",
+      "array_sha256": {
+        "raw": "f00966e01464c7b662087be7ae8c886aae7289f45b2ffb549812a11a1b2fec69",
+        "band1": "94ee928c359b69fa11b3a0847421389dde79887618585e8b0596d42edfe56866",
+        "band2": "641fb700cc371f1f48f5cba38fae5c95766efb203c806f22cbea724f270bd025",
+        "band3": "b80f5d40b6639b33137e364863a52d6602c07fc2a180592af9e7252ec5bcbc01",
+        "band4": "6d3a36ca1cd9431127041101fbcc98beabc0b22527634d1127babe2ed5292bbc",
+        "band5": "cdd11553aaa80ec7eb6fb54b9b13264b9f4454a4eea72131f8f2480813242f1d"
+      },
+      "exact_official_raw_trials": 3600,
+      "nan_tail_single_filter_checks": 18
+    },
+    {
+      "subject": 6,
+      "official_sha256": "5212f54639274a8287405f1ae66580f00278c98b39252b64702e14286a7f2af3",
+      "array_sha256": {
+        "raw": "aeb78b59acfe22665fd3e32912a72fb7d146f35945757b1e554d1671e2fd579d",
+        "band1": "c9dbaabb0c39e22d0c857db4ad13ba3b86605ba24d01a18fd6cfc5fbe2841bfa",
+        "band2": "94df6dd4d5682011bd4260191c6953450969451ee766927c89189a860c4147f3",
+        "band3": "b4f1cd54e8b185463f489502b2e72fb7f9c8a49894918eb69776246d038c01cb",
+        "band4": "c50729eba10e18eb504b4fcff38ff2978430eb6d60fe43fab3211576c3fd264a",
+        "band5": "827ab1ebea5c2f8631ea99490f984e47bac850610a216b8e7b1ba3d84d49bf86"
+      },
+      "exact_official_raw_trials": 3600,
+      "nan_tail_single_filter_checks": 18
+    },
+    {
+      "subject": 7,
+      "official_sha256": "84a2fc80941a239b8980c023c3624c6a13c5db96bc5eb290717efe4f5a12131b",
+      "array_sha256": {
+        "raw": "ca2060c512a6b10e31af952cbbdfba1e450505669954a54c5d8a97711daa8064",
+        "band1": "7dae16e277d01130bd2edddbf86219663f3808c2b0c678adfa8a97b78976ee2d",
+        "band2": "47b1da7efcde0867e330b7ef1132b2261c787af62cbc1d7d74ce9e716283472c",
+        "band3": "cb7c7d08315d8c193c2b18a77eb36538d24bfef0c560509b820301db26b7922b",
+        "band4": "0618b5b1772679b9b04f9ed09b2bad4d2e678746f973f32c0645445606f2c6e0",
+        "band5": "24f9a2fe5c20cc54099b125ca07eab4cf8cb52766be27ed6db2b5cdad64514c4"
+      },
+      "exact_official_raw_trials": 3600,
+      "nan_tail_single_filter_checks": 18
+    },
+    {
+      "subject": 8,
+      "official_sha256": "4b71679be39b5f6b0caceae94cf0a6e03de5b41693a12735b3d2424240715eea",
+      "array_sha256": {
+        "raw": "f3935b7125cf8161f56627245166664d10b62b3bd01b8cc2921d445338e70471",
+        "band1": "978107e3655260ca4ccf8b28031b584ea9cb2713d034a3c40b566aa1796da24d",
+        "band2": "340716e9fee4ac1fd2a0f6d501f7448b5f4bcc986ae6685c0c481c78dfb7af54",
+        "band3": "4358a1db0cecf3b8824273ec9bf2055f641160d4bcc7a599b2467974c876165a",
+        "band4": "483d773c72da8b142f969c79bf4460235a14841472880a1b3cd88c832646ed0e",
+        "band5": "51a8e02cab90791f85a214dbb0c76b4401847427eee8c8e3243f5c409e5eb6cf"
+      },
+      "exact_official_raw_trials": 3600,
+      "nan_tail_single_filter_checks": 18
+    },
+    {
+      "subject": 9,
+      "official_sha256": "be981fbad45b1cda07b8cd449670b153b2c337a65a360cdd8dc0721f074c94e6",
+      "array_sha256": {
+        "raw": "6799da763e6a0bac979726e503ffe9d03d87b14e49db8be88ae03cfa5e8a5a2c",
+        "band1": "d9b0df57fe090a7f8541b4eaa170cf6ad8ee47038c9df89b9c435049dcb409f7",
+        "band2": "bdb82518427a0e4ef8fe09f4908dcd5d1e81e1f0016b7336354d25a927b710c5",
+        "band3": "dbd8a0ca6c75a7f9d780941321bba5deb1a5702128ae805e63af6d823410f0cf",
+        "band4": "46413b7362fca9b60d6c0a8f3d6fa7306e5ad54a9abea14a267e7b23bf222d57",
+        "band5": "7d46fc5f3e29c3e25487eb33c5a08e8e1ff4011d6763c6bf3dcaddbe91a2b3f6"
+      },
+      "exact_official_raw_trials": 3600,
+      "nan_tail_single_filter_checks": 18
+    },
+    {
+      "subject": 10,
+      "official_sha256": "a490e0a7176237d576dc560bdcc24faccf98124196e89427c67540df62334aae",
+      "array_sha256": {
+        "raw": "d30dc7212ee8f6715119a2a4ed1d549eea3e8decb2f19f95b77fa105e5c6be18",
+        "band1": "aadd2801146455da2a987ee22787d4c83e2730d7f626d82fc98dec12f8161bb4",
+        "band2": "671c145184aaa5296a0ebffafb03b03acce1bf99b9d635ab054a49183025e165",
+        "band3": "4cbe6afe8040b620e87559872318a895cc1af4678581a08c995c8fc183bc69e0",
+        "band4": "0db91fc30f52b49cb3bdb13186b5412ff625adb8a0814066d5079cd55f85d178",
+        "band5": "dd167183a3023d633c68494ec26e0346922f03881950ad70a2170c7b62ddb306"
+      },
+      "exact_official_raw_trials": 3600,
+      "nan_tail_single_filter_checks": 18
+    },
+    {
+      "subject": 11,
+      "official_sha256": "e87a842b62ec3acf9b440086fee783e1a826e14481e62e1dced3204a8f6db424",
+      "array_sha256": {
+        "raw": "ef49e5bbbe1635afc6719b90ac76e624a82d9cb7ab7462ee2dcdc683b6b1d1e3",
+        "band1": "80d7a1ceea2b8beadef81ea35fbf1a9cefe7abc57ff17665688bd0a79b1b23b2",
+        "band2": "5e05c75115da2881e7b372259a34bb086c01b35b84932f3516f97d76dcea137c",
+        "band3": "a1f534cebe5a9ce4240e9e691df5834fd4c5eaf4274db001cfb70a35ca2e3208",
+        "band4": "afc474eb79f03a74d3bdece4a0d13ba83cfce5af5068a156164915a6b311bf6e",
+        "band5": "18a7e11b1431aaa2749f46189a6849aa228cfd1c817ff9ada5107600ccff683c"
+      },
+      "exact_official_raw_trials": 3600,
+      "nan_tail_single_filter_checks": 18
+    },
+    {
+      "subject": 12,
+      "official_sha256": "cf7143852f55f5db40fdf7e6e0a99dc48e041cb9c9380b91537dd4c0c982fc2f",
+      "array_sha256": {
+        "raw": "feb4ce7d4e540d2bd8a266b32679aebd0b6fb101c7658427d25efc26a937a06c",
+        "band1": "95f7100b5cdb368a8b9b20353f677168aaf71ddeddb45bc5bef224a89ef9a545",
+        "band2": "2db723bb6207428fa40da086461f57f6362a618300588780a1e82ca96f86a145",
+        "band3": "2cb430ef9586ada6fd65db7db5107f060e836315b2f0878862625b3fad2ae9c8",
+        "band4": "31416f0f6995e4b17da4270beb60e1001316b40534050ff0503c9287b1fe5b72",
+        "band5": "ff7a7ab917ff1f735bb57ffb37bb3012472f7d3b56f7d8eeee29b81c554dd4b9"
+      },
+      "exact_official_raw_trials": 3600,
+      "nan_tail_single_filter_checks": 18
+    },
+    {
+      "subject": 13,
+      "official_sha256": "333e6b2bd916621104b6b3aaa811cb38b367d7adf13e28897d34c2fdf52417cc",
+      "array_sha256": {
+        "raw": "bf6bea3e52e4bb7f2c0abf4274cb7a86349d908a36b4fc156fc8f3df6c051559",
+        "band1": "2de35ec23e9b41ed393278bb2c816be5293637fa7befdab574e5837d2394570d",
+        "band2": "66e7b95253dba6ed8c110e54d88e360dce7e58700e5dfff2afefd6925f1f2203",
+        "band3": "b612799c4d7e3f2838452f12d97629f5c5fb52c91b83807b8c0339dfe1d2f0d0",
+        "band4": "b5e85e9eedbaf4cee9e0abb0a11f45ef5c9f686662bd85d978172905a8a9226c",
+        "band5": "6cf00aba080b80e6528cce0c2c33d8cf524b99c1edfa9ae531edbbe6358b31fe"
+      },
+      "exact_official_raw_trials": 3600,
+      "nan_tail_single_filter_checks": 18
+    },
+    {
+      "subject": 14,
+      "official_sha256": "ef7a9cdbfcf3f305d2dd61b2ea00fff4b34d97d3c325d3c18413e1d38b5df5df",
+      "array_sha256": {
+        "raw": "a7a7709dff310847032ba7c3d3b7dcc787f099fb0a73ac75b9c05159af5304c4",
+        "band1": "71dc0e5f9b06928805f3bc23307f1f42ae1576b7318d0d5bbe6799a53ae34d6b",
+        "band2": "4426874f77446d32a2194f2d02e19820e0be94c42406b2505d7b00b69ce6ea77",
+        "band3": "66d3a7ec8b4417746914359f7f7ec4200d88e908898423cbd36d0b276fa09d6b",
+        "band4": "49e0621b8e70e43c88d0ee82ae06f8983c221d7ad0f1cf02530d8b0b48bfec85",
+        "band5": "befc5560ee49a3487b8c722edc3e4ce203bde6dc1ae150baf0e22c004662ca46"
+      },
+      "exact_official_raw_trials": 3600,
+      "nan_tail_single_filter_checks": 18
+    },
+    {
+      "subject": 15,
+      "official_sha256": "097db5fd0ae5cc48f8d47576b4a896623ab92f7abeca58408e90db549e6c1a69",
+      "array_sha256": {
+        "raw": "c748089fd60ff092c1927687f3df9c68c09dc15199ff295d1f75adeb337f0a9a",
+        "band1": "aa949d40250e7f501cba2451a4972b8fc2e724ef8973e3e27ed7cfae7d21c7e9",
+        "band2": "2daaa944228a4ba25462d83627c53ea8cbea8b1cf0e331501a769d024e62686e",
+        "band3": "f88158242b03e2fb46abe0a5a6f7394523c118e83b28c6b9c9e89c9041698be8",
+        "band4": "1245bbb4b848672ae54724245206f919de5130abfb351ea8e83afe0f15a506f6",
+        "band5": "5b65809797f9b75ef341554d19a920e2f02e9162ad786fdd7fd052e50478aeb5"
+      },
+      "exact_official_raw_trials": 3600,
+      "nan_tail_single_filter_checks": 18
+    }
+  ]
+}

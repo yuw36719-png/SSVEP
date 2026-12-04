@@ -1,0 +1,92 @@
+{
+  "rows": [
+    1,
+    2,
+    25,
+    30,
+    32,
+    33,
+    34,
+    47,
+    58
+  ],
+  "donor_subjects": [
+    2,
+    3,
+    4,
+    5
+  ],
+  "calibration_trials": 400,
+  "sources": "Shuffled labelled calibration and query EEG loaded directly from official MAT for the two targets",
+  "weight_sha256": "b28caf9005421a768a00204ca6c0024ef1ccc3ea0f3be48b2ff84f771f0bc4c7",
+  "single_repeat_sha256": "e0e656ab5891c26b517ebe26516da1a1d6fc657eed63597798e50eff710aebd1",
+  "inference_decoder_sha256": "bdf20eb4d7a70629f7c2d2c99a336a4afc8904e4e00dc91e851e45cc27e4f68d",
+  "prefix_length": 160,
+  "all_future_target_samples_hidden": true,
+  "checked": [
+    {
+      "subject": 6,
+      "test_zero_based": 17,
+      "train_zero_based": [
+        0,
+        1
+      ],
+      "scores": {
+        "full": {
+          "max_abs_score_difference": 0.0,
+          "joint_matched": 200,
+          "known_region_five_matched": 200
+        },
+        "uncorrected": {
+          "max_abs_score_difference": 0.0,
+          "joint_matched": 200,
+          "known_region_five_matched": 200
+        },
+        "asymmetric_b": {
+          "max_abs_score_difference": 0.0,
+          "joint_matched": 200,
+          "known_region_five_matched": 200
+        }
+      },
+      "singleton_trials": [
+        90,
+        25,
+        7
+      ],
+      "singleton_max_abs_score_difference": 5.7220458984375e-06,
+      "reference_file_sha256": "4b4bde82bb4a4cc559edfc40923122e5f4b19d556a8c4204bfc9b71bd83a2283"
+    },
+    {
+      "subject": 15,
+      "test_zero_based": 0,
+      "train_zero_based": [
+        1,
+        2
+      ],
+      "scores": {
+        "full": {
+          "max_abs_score_difference": 0.0,
+          "joint_matched": 200,
+          "known_region_five_matched": 200
+        },
+        "uncorrected": {
+          "max_abs_score_difference": 0.0,
+          "joint_matched": 200,
+          "known_region_five_matched": 200
+        },
+        "asymmetric_b": {
+          "max_abs_score_difference": 0.0,
+          "joint_matched": 200,
+          "known_region_five_matched": 200
+        }
+      },
+      "singleton_trials": [
+        12,
+        138,
+        194
+      ],
+      "singleton_max_abs_score_difference": 5.7220458984375e-06,
+      "reference_file_sha256": "fdaa695c17341aedd01b34487d5c58f5053a6525cd17dad67ab6424923b5be46"
+    }
+  ]
+}

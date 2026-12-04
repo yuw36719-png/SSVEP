@@ -7,6 +7,7 @@ the ten paired subject differences in percentage points.
 """
 import argparse
 import csv
+from hashlib import sha256
 from io import StringIO
 from pathlib import Path
 
@@ -16,7 +17,7 @@ from scipy.stats import t
 
 HERE = Path(__file__).resolve().parent
 ASYMMETRIC = HERE / "results" / "predictions"
-CURVE = HERE.parent / "ssvep200_validation" / "calibration_curve" / "results" / "predictions.npz"
+FB_REFERENCE = HERE / "results" / "fbtdca_budget_reference.npz"
 OUTPUT = HERE / "results" / "calibration_budget_comparison.csv"
 SUBJECTS = np.arange(6, 16)
 BLOCKS = np.arange(18)
@@ -44,28 +45,23 @@ def asymmetric_hits():
 
 
 def fb_hits():
-    with np.load(CURVE, allow_pickle=False) as z:
-        axes = [z[key] for key in ("subject", "calibrations", "window_samples", "test_block", "true_target", "method")]
-        subjects, budgets, windows, blocks, targets, methods = axes
-        if (not np.array_equal(np.sort(subjects), np.arange(1, 16))
-                or not np.array_equal(np.sort(budgets), BUDGETS)
-                or not np.array_equal(np.sort(windows), (50, 125))
-                or not np.array_equal(blocks, BLOCKS + 1)
-                or not np.array_equal(targets, TARGETS + 1)
-                or set(methods.tolist()) != {"B", "FB-TDCA"} or len(methods) != 2):
-            raise ValueError("Unexpected calibration-curve subject, budget, window, block, target or method axis")
+    with np.load(FB_REFERENCE, allow_pickle=False) as z:
+        targets = TARGETS + 1
+        if (not np.array_equal(z["subject"], SUBJECTS)
+                or not np.array_equal(z["calibrations"], BUDGETS)
+                or not np.array_equal(z["test_block"], BLOCKS + 1)
+                or not np.array_equal(z["true_target"], targets)
+                or z["method"].item() != "FB-TDCA" or z["window_samples"].item() != 125):
+            raise ValueError("Unexpected FB-TDCA reference axes, method or window")
         pred = z["predictions"]
-        if pred.shape != tuple(len(axis) for axis in axes) or pred.dtype != np.uint8:
-            raise ValueError("FB-TDCA predictions differ from the declared archive axes")
-        people = [np.flatnonzero(subjects == s).item() for s in SUBJECTS]
-        window = np.flatnonzero(windows == 125).item()
-        method = np.flatnonzero(methods == "FB-TDCA").item()
-        for budget in BUDGETS:
-            index = np.flatnonzero(budgets == budget).item()
-            trials = pred[people, index, window, :, :, method]
-            if trials.shape != (10, 18, 200) or np.any(trials < 1) or np.any(trials > 200):
-                raise ValueError(f"Invalid FB-TDCA predictions for {budget} personal blocks")
-            yield int(budget), trials == targets
+        shape = (len(SUBJECTS), len(BUDGETS), len(BLOCKS), len(TARGETS))
+        if pred.shape != shape or pred.dtype != np.uint8 or np.any(pred < 1) or np.any(pred > 200):
+            raise ValueError("Invalid one-based FB-TDCA predictions")
+        # Hash of these subject × budget × block × target labels from the original archive.
+        if sha256(pred.tobytes()).hexdigest() != "df1db4fc9a65005d682c4383d80fcfaf116abc2c644533cf69cd861dd6997649":
+            raise ValueError("The FB-TDCA labels differ from their published source")
+        for index, budget in enumerate(BUDGETS):
+            yield int(budget), pred[:, index] == targets
 
 
 def counts(asym, fb):

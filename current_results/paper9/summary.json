@@ -1,0 +1,68 @@
+{
+  "all_15": {
+    "trials": 54000,
+    "selected_hits": 39880,
+    "selected_region_hits": 53027,
+    "selected_known_region_five_hits": 40311,
+    "original_hits": 38239,
+    "original_region_hits": 52816,
+    "original_known_region_five_hits": 38782,
+    "selected_pct": 73.85185185185185,
+    "selected_region_pct": 98.19814814814815,
+    "selected_known_region_five_pct": 74.65,
+    "original_pct": 70.81296296296296,
+    "original_region_pct": 97.80740740740741,
+    "original_known_region_five_pct": 71.81851851851852,
+    "subjects_improved": 11,
+    "subjects_tied": 1,
+    "difference_pp": 3.0388888888888888,
+    "paired_subject_95ci_pp": [
+      0.5807999702143087,
+      5.496977807563469
+    ]
+  },
+  "selection_S1_S5": {
+    "trials": 18000,
+    "selected_hits": 13573,
+    "selected_region_hits": 17741,
+    "selected_known_region_five_hits": 13680,
+    "original_hits": 13169,
+    "original_region_hits": 17727,
+    "original_known_region_five_hits": 13283,
+    "selected_pct": 75.40555555555555,
+    "selected_region_pct": 98.56111111111112,
+    "selected_known_region_five_pct": 76.0,
+    "original_pct": 73.16111111111111,
+    "original_region_pct": 98.48333333333333,
+    "original_known_region_five_pct": 73.79444444444445,
+    "subjects_improved": 2,
+    "subjects_tied": 1,
+    "difference_pp": 2.2444444444444445,
+    "paired_subject_95ci_pp": [
+      -5.557440405216161,
+      10.04632929410505
+    ]
+  },
+  "outside_selection_S6_S15": {
+    "trials": 36000,
+    "selected_hits": 26307,
+    "selected_region_hits": 35286,
+    "selected_known_region_five_hits": 26631,
+    "original_hits": 25070,
+    "original_region_hits": 35089,
+    "original_known_region_five_hits": 25499,
+    "selected_pct": 73.075,
+    "selected_region_pct": 98.01666666666667,
+    "selected_known_region_five_pct": 73.975,
+    "original_pct": 69.63888888888889,
+    "original_region_pct": 97.46944444444445,
+    "original_known_region_five_pct": 70.83055555555555,
+    "subjects_improved": 9,
+    "subjects_tied": 0,
+    "difference_pp": 3.436111111111111,
+    "paired_subject_95ci_pp": [
+      0.8993724098676901,
+      5.972849812354532
+    ]
+  }
+}
