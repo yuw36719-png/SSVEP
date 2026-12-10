@@ -1,0 +1,52 @@
+{
+  "design": "Historical S1-S15. 18 physical blocks, 66 channels. Same 17 x 200, same 20:20:500 ms decisions, cue 500 ms. Reproduce plain_fixed 571.743503. No new-subject claims.",
+  "primary": "joint: train geometry menu selection, same winning menu as fine, extended causal risk model. Contrast to plain_fixed. No changes to EEG logits. Threshold 0.05.",
+  "arms": {
+    "plain_fixed": "preceding locked per-fold uniform menu and original risk head",
+    "fine": "31 uniform menus plus variable patch menus, original risk",
+    "history": "locked uniform menu with history risk",
+    "joint": "fine menu with history risk",
+    "geometry_only": "best mixed menu even if a uniform option wins, original risk",
+    "adapt_history": "select menu again on extended risk, using all candidates",
+    "pair80": "one opposed pair per patch by training separability, 80 targets, old risk",
+    "fixed80": "up and down 80, old risk"
+  },
+  "geometry": "Five training template Mahalanobis distances at 40,80,120,180,260 ms, excluding held block. Generate masks on 12 fit blocks and compare on 5 calibration blocks. Rebuild each chosen recipe on 17 for deployment. Candidate geometries use soft pair confusion, drop and exchange, or vary pairs across patches.",
+  "sizes": [
+    40,
+    44,
+    48,
+    52,
+    56,
+    60,
+    64,
+    68,
+    72,
+    76,
+    80,
+    84,
+    88,
+    92,
+    96,
+    100,
+    108,
+    116,
+    124,
+    132,
+    140,
+    148,
+    156,
+    160,
+    168,
+    180
+  ],
+  "thresholds": [
+    0.03,
+    0.04,
+    0.05,
+    0.06,
+    0.075
+  ],
+  "calibration": "5 blocks, rotate 4 train / 1 validate. Select using previous 35% observed and 65% predicted correct, average inner ITR over five thresholds. Use 2 bits/min preference for uniform when nearly tied. History features include comparisons to prior rivals, continuous evidence support, strength change and prediction persistence. No future queries.",
+  "metrics": "As risk570, equal-subject generalized Wolpaw, balanced-block and other timing checks. 20000 paired resamples, sign flips and Holm across seven contrasts to plain_fixed."
+}

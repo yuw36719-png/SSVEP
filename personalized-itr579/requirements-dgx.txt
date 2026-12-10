@@ -1,0 +1,6 @@
+# DGX Spark / CPython 3.12. Install the CUDA PyTorch wheel separately.
+numpy==2.2.6
+scipy==1.15.3
+pandas==3.1.1
+h5py==3.16.0
+

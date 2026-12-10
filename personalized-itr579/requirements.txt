@@ -1,0 +1,6 @@
+# Reference CPU environment, CPython 3.11 (64-bit).
+numpy==1.26.4
+scipy==1.13.1
+pandas==1.5.3
+h5py==3.16.0
+
